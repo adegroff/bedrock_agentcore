@@ -24,7 +24,8 @@
     "AWS_DEFAULT_REGION": "us-west-2",
     "CLAUDE_CONFIG_DIR": "/home/vscode/.claude",
     "MFA_DEVICE": "${localEnv:MFA_DEVICE}",
-    "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin"
+    "PATH": "${containerEnv:PATH}:/home/vscode/.local/bin",
+    "UV_PYTHON_PREFERENCE": "only-managed"
   },
   "customizations": {
     "vscode": {
