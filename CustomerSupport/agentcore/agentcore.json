@@ -12,8 +12,19 @@
       "platformVersion": "V2",
       "protocol": "HTTP",
       "requestHeaderAllowlist": [
-        "X-Amzn-Bedrock-AgentCore-Runtime-Custom-User-Id"
-      ]
+        "X-Amzn-Bedrock-AgentCore-Runtime-Custom-User-Id",
+        "Authorization"
+      ],
+      "authorizerType": "CUSTOM_JWT",
+      "authorizerConfiguration": {
+        "customJwtAuthorizer": {
+          "discoveryUrl": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_O1RbSwmwa/.well-known/openid-configuration",
+          "allowedClients": [
+            "2qidf34tk3s0g1ni03cu9evji1",
+            "4i6rn0lf7hf97pvprom7l44f0e"
+          ]
+        }
+      }
     }
   ],
   "memories": [
@@ -42,7 +53,7 @@
   "onlineEvalConfigs": [],
   "agentCoreGateways": [
     {
-      "name": "my-gateway",
+      "name": "my-gateway-secure",
       "protocolType": "None",
       "targets": [
         {
@@ -67,7 +78,16 @@
           ]
         }
       ],
-      "authorizerType": "NONE",
+      "authorizerType": "CUSTOM_JWT",
+      "authorizerConfiguration": {
+        "customJwtAuthorizer": {
+          "discoveryUrl": "https://cognito-idp.us-west-2.amazonaws.com/us-west-2_O1RbSwmwa/.well-known/openid-configuration",
+          "allowedClients": [
+            "2qidf34tk3s0g1ni03cu9evji1",
+            "4i6rn0lf7hf97pvprom7l44f0e"
+          ]
+        }
+      },
       "enableSemanticSearch": false,
       "exceptionLevel": "NONE"
     }
