@@ -2,6 +2,11 @@
 
 Workspace for the Amazon Bedrock AgentCore workshop labs.
 
+## Workshops
+
+- **Workshop 1:** [Getting Started with Amazon Bedrock AgentCore](https://catalog.workshops.aws/agentcore-getting-started/en-US)
+- **Workshop 2:** [Diving Deep with Amazon Bedrock AgentCore](https://catalog.workshops.aws/agentcore-deep-dive/en-US)
+
 ## Dev container
 
 Open this folder in VS Code and choose **Reopen in Container**. The container
