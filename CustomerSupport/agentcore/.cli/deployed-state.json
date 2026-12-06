@@ -1,0 +1,10 @@
+{
+  "targets": {
+    "default": {
+      "stackArn": "arn:aws:cloudformation:us-west-2:823895590574:stack/AgentCore-CustomerSupport-default/d1bc6120-eeae-11f1-90e0-0aacf202c795",
+      "resources": {
+        "credentials": {}
+      }
+    }
+  }
+}

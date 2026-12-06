@@ -1,0 +1,557 @@
+{
+  "sessionsRequested": 14,
+  "sessionsEvaluated": 14,
+  "results": [
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "96f43857-e615-4934-a1fe-129f924ace7a",
+          "traceId": "6b10b7461f9d29b132e8546416965044"
+        }
+      },
+      "explanation": "The task is a simple user query 'What can you do?' with no prior context establishing specific tool capabilities, policies, or constraints. The response describes itself as a customer support assistant capable of product lookup and return policy information, which is a plausible self-description without any ground truth to contradict it. Since there's no external context or tool output provided to verify against, we must assess internal consistency and plausibility. The response is coherent, consistent, and doesn't make any verifiably false claims. It appropriately sets expectations and invites further interaction. Without evidence of hallucination or contradiction to a known ground truth, the response appears accurate for what it claims to be able to do.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 816,
+        "outputTokens": 150,
+        "totalTokens": 966
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "0008572c-5019-41c2-a512-7ac5b6ddc84f",
+          "traceId": "6b116d3936450f84200d13dc4b613a2b"
+        }
+      },
+      "explanation": "The response accurately reports the product info (Smart Watch, PROD-002, $249.99, fitness tracker with heart rate monitor, GPS, 5-day battery) matching the tool output. It also accurately reports the return policy (30-day window, original packaging, unused or defective, full refund to original payment method), matching the tool output. The assistant correctly notes it cannot save email preferences since no such tool was called, which is consistent with the given context (no tool for updating preferences was invoked). All factual claims align with the tool results, and no hallucinated information is introduced. The response addresses the core intent of providing product and return policy information. Minor omissions (like not explicitly acknowledging Sarah's name usage elsewhere) do not affect correctness.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1106,
+        "outputTokens": 167,
+        "totalTokens": 1273
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "cd47e808-4f64-4fea-a4aa-730803b0d662",
+          "traceId": "6b116e747d6a90e4610ad7181c2f8e0d"
+        }
+      },
+      "explanation": "The context provided is minimal - just a user asking 'Do you know anything about me?' with no prior conversation history, user profile data, or tool outputs shown. The assistant's response includes specific claims (name Sarah, email preference, Smart Watch purchase on December 3, 2026) that are not substantiated by any visible information in the given context. Without access to an underlying database or tool output confirming these details, this appears to be fabricated or hallucinated information not grounded in the provided context. Since there's no tool output shown in the context to verify these claims, and the instructions state tool output takes priority, but no such output exists here, the specific factual claims cannot be verified and appear to be invented.",
+      "value": 0,
+      "label": "Incorrect",
+      "tokenUsage": {
+        "inputTokens": 780,
+        "outputTokens": 159,
+        "totalTokens": 939
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "9e655b0d-0921-4a73-83fe-98bda52ac592",
+          "traceId": "6b1171db601cc9ea76ccc4cc6e7b4e5f"
+        }
+      },
+      "explanation": "The assistant correctly states it has no access to order/purchase history and explains its actual tool capabilities (product lookup, return policy). It provides reasonable alternative suggestions (checking email, account order history, contacting support) and offers further help if given a product name/ID. There are no factual errors or hallucinations; the response accurately reflects its limitations and offers helpful next steps without fabricating information about the purchase.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 856,
+        "outputTokens": 98,
+        "totalTokens": 954
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "0e0a45e6-898a-44ee-a2a9-25f970dbb094",
+          "traceId": "6b1174693765ccf06a0780601f129a73"
+        }
+      },
+      "explanation": "The context provided does not include any prior conversation, user profile, or system data establishing the user's name as Sarah or a preference for email contact. Without access to any underlying tool output or memory data confirming these facts within the given context, there is no verifiable basis for the claims made. Since the instructions state that tool output should take priority but no such tool output is shown here, and no information in the visible context supports the name 'Sarah' or 'email' preference, this appears to be fabricated or hallucinated information not grounded in the provided context. Therefore, the response cannot be verified as correct and should be treated as hallucinated content unless supporting data was provided elsewhere (which it was not in this context).",
+      "value": 0,
+      "label": "Incorrect",
+      "tokenUsage": {
+        "inputTokens": 726,
+        "outputTokens": 159,
+        "totalTokens": 885
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "2bbf98d1-3740-4cb4-87c5-de678677c2d6",
+          "traceId": "6b1192c4451c9b080672cf892f3fd9a1"
+        }
+      },
+      "explanation": "The assistant correctly reports the product details for PROD-003 (Laptop Stand, $39.99, accessories category) and accurately states the return policy for accessories (14-day window, original packaging/unused condition, store credit or exchange refund) as given in the tool results. It correctly notes that no warranty information was found in the tool outputs, which matches the context since no warranty data was retrieved. It appropriately distinguishes return policy from warranty coverage, avoiding hallucination. However, the response introduces unsupported context not present in the given conversation - it references 'Sarah', a 'Smart Watch' the user recently bought, and a preference for 'email updates' - none of which appear anywhere in the provided context. These are fabricated details not grounded in the tool outputs or user message, which only asked to check the warranty for PROD-003. This constitutes a hallucination of information about the user and their purchase history, which is a factual inaccuracy introduced into the response, even though the core product/policy information is correct.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 1290,
+        "outputTokens": 220,
+        "totalTokens": 1510
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "2bbf98d1-3740-4cb4-87c5-de678677c2d6",
+          "traceId": "6b1193301a792f606c3c1d3c53d074e4"
+        }
+      },
+      "explanation": "The response accurately reflects the tool outputs: PROD-003 is the Laptop Stand ($39.99, accessories category), no warranty info is available, and the search for 'PROD-003 warranty' returned no results. It correctly states the accessories return policy (14 days, original packaging, unused, store credit/exchange) and distinguishes it from warranty. It also correctly identifies PROD-002 as the Smart Watch ($249.99, fitness tracker with heart rate monitor, GPS, 5-day battery) based on the tool result. The claim that the Smart Watch's return policy is 'probably' the electronics one is appropriately hedged, explicitly noting it hasn't been confirmed - this is a reasonable and honest qualification rather than a factual error, since the assistant did not actually call get_return_policy for the watch's category. All stated facts align with the tool outputs, and no hallucinated information is introduced. The response appropriately avoids guessing at warranty terms not present in the data. Overall, all factual claims are accurate and consistent with the tool results provided.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1886,
+        "outputTokens": 226,
+        "totalTokens": 2112
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "d88ef0d7-30df-4113-a051-fe322de39ed2",
+          "traceId": "6b1195251a3f88c36b36052b1d5bb80a"
+        }
+      },
+      "explanation": "The assistant correctly notes that no warranty information is available from the tools, which is accurate - neither tool call returned warranty data, only return policy and product info. The product details (price $39.99, category accessories, description) match the tool output exactly. The return policy details (14 days, original packaging/unused, store credit or exchange) also match the tool output exactly. The response correctly distinguishes between return policy and warranty, avoiding fabricating warranty info. However, it introduces an unsupported claim: 'Since you prefer email, I'd suggest asking them to reply by email' - there's no context indicating the user prefers email communication, and mentioning a 'recent Smart Watch' is also unsupported by the given context, as no such product was mentioned. These are fabricated/hallucinated details not grounded in the provided context, which could mislead the user.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 1128,
+        "outputTokens": 189,
+        "totalTokens": 1317
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "600b4b9f-20ef-4752-808c-dcb826a689e2",
+          "traceId": "6b1199c721c2e86644e326b50ab196e2"
+        }
+      },
+      "explanation": "The tool result shows product 'Laptop Stand', warranty_months 6, status 'expired', expires '2026-01-01'. The assistant correctly relays all these facts accurately. However, it introduces an unprompted mention of a 'recent Smart Watch purchase' which is not grounded in any provided context or tool data - this appears to be a hallucination not supported by the conversation. This is an extraneous fabricated detail not present in the tool output or user request, which could mislead the user into thinking the assistant has knowledge of a smart watch purchase that was never mentioned.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 971,
+        "outputTokens": 135,
+        "totalTokens": 1106
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "600b4b9f-20ef-4752-808c-dcb826a689e2",
+          "traceId": "6b1199f522027b374a536d6f482a3e4c"
+        }
+      },
+      "explanation": "The assistant's response accurately reflects the tool output: Smart Watch (PROD-002), warranty_months 24, status active, expires 2028-01-15. All stated facts match the tool results exactly. The additional offers (return policy, email updates) are reasonable extensions and not factually incorrect. There's a minor unverified claim that the user 'bought recently' the Smart Watch, which is a slight assumption not explicitly confirmed by tool data, but this is a minor embellishment rather than a meaningful factual error that would mislead the reader about warranty status. The core answer is correct and fully supported by the tool output.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1432,
+        "outputTokens": 146,
+        "totalTokens": 1578
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "600b4b9f-20ef-4752-808c-dcb826a689e2",
+          "traceId": "6b119a1602150f0c7e9ef12a2de55770"
+        }
+      },
+      "explanation": "The assistant's response accurately summarizes the troubleshooting tips found in the web search results: checking basics (power, charge, Bluetooth on), restarting devices, forgetting/re-pairing, reducing interference/distance, checking volume/audio output, cleaning speaker grilles/contacts for one-sided audio issues, testing with another device, and updating firmware. All these points are directly supported by the search results content. No fabricated or contradictory claims are present. The mention of 'Hi Sarah' and 'since you prefer email' refers to context not explicitly shown in the provided conversation, but this is a minor stylistic/personalization detail not verifiable as incorrect, and doesn't constitute a factual error about the troubleshooting content itself. The core task—summarizing search results on Bluetooth troubleshooting—is handled correctly and faithfully to the source material, with no meaningful inaccuracies affecting the substance of the answer. Missing minor details (e.g., specific apps for iOS) is a completeness issue, not a correctness issue.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 3908,
+        "outputTokens": 212,
+        "totalTokens": 4120
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "0edaa5ff-b714-418e-bc8d-844f1603777d",
+          "traceId": "6b11e408483d99ad2061513379dcb6d2"
+        }
+      },
+      "explanation": "The assistant's response accurately reflects the tool result: 30-day return window, original packaging required with item unused or defective, and full refund to original payment method. All stated facts match the tool output exactly, with no hallucinated or incorrect details. The offer to help further is a reasonable addition and doesn't introduce inaccuracies.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 882,
+        "outputTokens": 80,
+        "totalTokens": 962
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "e92caf2d-799e-499e-a961-da636abcdf81",
+          "traceId": "6b11e80718113e543c42331b0dffd410"
+        }
+      },
+      "explanation": "The tool result shows product: Wireless Headphones, warranty_months: 12, status: active, expires: 2027-03-01. The assistant correctly reports all these values: product name, 12-month warranty, active status, and expiration date formatted as March 1, 2027. All facts match the tool output exactly. The offer to look up return policy is an additional helpful statement, not a factual claim that needs verification. No inaccuracies are present.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 905,
+        "outputTokens": 113,
+        "totalTokens": 1018
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "87c2e70d-2559-44d8-99d7-6e557254a12e",
+          "traceId": "6b11e8293926318d7a3d512f6d4c3dc6"
+        }
+      },
+      "explanation": "The user only provided their name and mentioned purchasing a USB-C Hub, without stating a specific question or issue. The assistant's response appropriately greets the user, acknowledges the product, and asks clarifying questions about what kind of help is needed, offering plausible options (specs, warranty, return policy, troubleshooting) and requesting a product ID for faster lookup. There are no factual claims made that could be verified as true or false - it's a clarifying/informational response. Since there's no factual content to be wrong about, and the response appropriately addresses the ambiguous intent of the user's message, it should be considered correct.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 771,
+        "outputTokens": 141,
+        "totalTokens": 912
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "87c2e70d-2559-44d8-99d7-6e557254a12e",
+          "traceId": "6b11e83a3837276e07f3499d00a514f7"
+        }
+      },
+      "explanation": "The tool output states: Window: 14 days, Condition: must be in original packaging and unused, Refund: store credit or exchange. The assistant accurately reports all three facts. It also adds a sentence: 'Accessories aren't refunded to the original payment method.' This is a reasonable inference/clarification consistent with 'store credit or exchange' being the only refund options, not an explicit contradiction of the tool data. It doesn't introduce false information beyond what's implied by the policy (since store credit/exchange excludes original payment refund). The rest of the response (asking about purchase date, offering further help) is appropriate and doesn't misstate facts. Thus the response is accurate and addresses the user's question fully.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1052,
+        "outputTokens": 156,
+        "totalTokens": 1208
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "87c2e70d-2559-44d8-99d7-6e557254a12e",
+          "traceId": "6b11e8407e61e31b2aaec9bb268cbc6b"
+        }
+      },
+      "explanation": "The assistant's response accurately reflects the tool output: Product ID PROD-004, price $54.99, and description '7-in-1 USB-C hub with HDMI, USB-A, SD card reader, and ethernet' matches exactly. No factual errors are introduced, and the offer to check warranty status is a reasonable follow-up consistent with prior conversation context. The response fully addresses the user's request for product information without contradicting the tool result.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1317,
+        "outputTokens": 105,
+        "totalTokens": 1422
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "87c2e70d-2559-44d8-99d7-6e557254a12e",
+          "traceId": "6b11e846391f2a044b36155c474c8ff3"
+        }
+      },
+      "explanation": "The assistant accurately reports the tool result: product Smart Watch, 24-month warranty, active status, expiring January 15, 2028. It correctly identifies that PROD-002 is the Smart Watch, not the USB-C Hub (which is PROD-004, consistent with earlier tool output), and offers to check the Hub's warranty instead. All factual claims align with the tool outputs provided in the context, and the response addresses the user's request appropriately.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1597,
+        "outputTokens": 108,
+        "totalTokens": 1705
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "87c2e70d-2559-44d8-99d7-6e557254a12e",
+          "traceId": "6b11e84c12d5c3842d02d76d714ba47c"
+        }
+      },
+      "explanation": "The user's name, Sarah, was stated at the start of the conversation. The assistant correctly recalls and confirms it. It also offers a relevant follow-up about checking the warranty on the USB-C Hub (PROD-004), which is consistent with prior conversation context. There are no factual errors in the response.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1686,
+        "outputTokens": 78,
+        "totalTokens": 1764
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "3c8902e9-8f90-4aef-849b-b1a7b196d86c",
+          "traceId": "6b11f5fb0162e3fa1924d80d0e2277cb"
+        }
+      },
+      "explanation": "The assistant's response accurately reflects the tool outputs: price $249.99, description matches exactly, warranty 24 months, status active, expiration January 15, 2028 (converted correctly from 2028-01-15). All facts align with the tool results with no hallucinations or contradictions. The additional offer to look up return policy is a reasonable, non-factual addition. No errors found.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1064,
+        "outputTokens": 99,
+        "totalTokens": 1163
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "3c8902e9-8f90-4aef-849b-b1a7b196d86c",
+          "traceId": "6b11f607572dc33e48dcc3ff64ce3ff1"
+        }
+      },
+      "explanation": "The tool returned: Window: 30 days, Condition: Defective items only after 15 days, Refund: Full refund within 15 days, replacement after. The assistant accurately restated this: full refund within 15 days, after 15 days only defective items can be returned for replacement. It then reasoned that since the user bought headphones 'last week' (within 15 days), they should be within the full refund window. This is a reasonable inference given 'last week' typically means within 7-14 days, consistent with being within 15 days, though there's some ambiguity (a week could be close to 15 days but generally still within it). This is a reasonable approximation, not a factual error. The assistant also correctly notes replacement may apply since the item is defective. All factual claims align with the tool output. No hallucination or contradiction. The additional offer to check warranty and help with return steps doesn't introduce inaccuracies. Overall the response is accurate and addresses the user's question well.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1403,
+        "outputTokens": 219,
+        "totalTokens": 1622
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "3c8902e9-8f90-4aef-849b-b1a7b196d86c",
+          "traceId": "6b11f60e6a8e5ad75c073c474febd3c0"
+        }
+      },
+      "explanation": "The assistant correctly reports the warranty details for PROD-001 (Wireless Headphones): 12 months coverage, active status, expires March 1, 2027 - matching the tool output exactly. It then connects this to the earlier conversation about defective headphones bought last week, correctly noting the 15-day full refund window still applies and that the warranty is active, which aligns with the previously stated return policy (30-day window, full refund within 15 days, replacement after, defective items only after 15 days). This is a reasonable inference assuming the headphones in question are indeed PROD-001, which is a reasonable assumption given context. No factual errors are introduced - the warranty data matches the tool result precisely, and the policy summary is consistent with the earlier tool output. The response is accurate and directly addresses the user's request without any hallucinated information.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1734,
+        "outputTokens": 186,
+        "totalTokens": 1920
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "3c8902e9-8f90-4aef-849b-b1a7b196d86c",
+          "traceId": "6b11f6155ce933d22bd5c3d83116c43d"
+        }
+      },
+      "explanation": "The assistant accurately reports the tool outputs: USB-C Hub price ($54.99), return policy for accessories (14-day window, must be unused/original packaging, refund as store credit or exchange), and warranty details (12 months, active, expires June 20, 2027). All these match the tool results exactly. The assistant correctly notes it cannot determine if the purchase falls within the 14-day window since the purchase date wasn't provided, which is an accurate and reasonable clarification rather than a factual error. No hallucinated or contradictory information is present. The response correctly addresses the user's request for return policy and warranty check without introducing inaccuracies.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 2428,
+        "outputTokens": 145,
+        "totalTokens": 2573
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "3c8902e9-8f90-4aef-849b-b1a7b196d86c",
+          "traceId": "6b11f61e3ae828d8004e553450ffa084"
+        }
+      },
+      "explanation": "The assistant lists its capabilities: product info lookup, return policy lookup, warranty checks, general web research, and helping decide next steps, while clarifying it cannot process returns/refunds itself. These claims are consistent with the tools used throughout the conversation (get_product_info, get_return_policy, WarrantyCheck). The mention of 'general research via web search' is not explicitly demonstrated in the conversation, but it's a plausible capability claim not contradicted by any evidence, and doesn't introduce a factual error relative to the context. One minor issue: the assistant addresses the user as 'Sarah' without any prior indication of the user's name, which could be seen as a hallucinated detail, but it doesn't affect the correctness of the capability listing itself, which is the core content being evaluated. Since the task is about listing capabilities and the response does so accurately based on the tools available and used, with only a minor unverified personalization detail, this is close to perfectly correct but the invented name is a factual inaccuracy (making up information about the user). This introduces a factual error not supported by context, which should lower the score slightly.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 2704,
+        "outputTokens": 241,
+        "totalTokens": 2945
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "8b5fc5f6-612d-4096-be58-1d7f1959e20d",
+          "traceId": "6b11f80960cc1b110ec6bd4a2dfdb30a"
+        }
+      },
+      "explanation": "The assistant's response accurately reflects the tool outputs: price $249.99, description matches the product info tool result, and warranty details (24 months, active status, expires 2028-01-15) match the WarrantyCheck tool result exactly. No factual errors or hallucinations are present. The response fully addresses the user's question about price and warranty, with an added offer to help further, which is not incorrect information.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1060,
+        "outputTokens": 102,
+        "totalTokens": 1162
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "8b5fc5f6-612d-4096-be58-1d7f1959e20d",
+          "traceId": "6b11f8145924046410b0b1325bca71ec"
+        }
+      },
+      "explanation": "The assistant accurately relays the tool's return policy: 30-day window, full refund within 15 days, defective-only replacement after 15 days. It then reasons that since the user bought headphones 'last week', they are within the 15-day full refund period - this is a reasonable inference (a week is typically within 15 days), though it's an assumption since exact purchase date isn't known. The statement 'you could also ask for a replacement' because they aren't working is slightly inconsistent with the policy, which states replacement is only offered after 15 days (when defective), while within 15 days a full refund is given regardless. This creates a minor inaccuracy - implying both refund and replacement are options within 15 days, when actually the policy ties replacement specifically to the post-15-day period. This is a minor imprecision rather than a major factual error, as the core policy details are correctly stated. The rest of the response (offering to check warranty) is appropriate and doesn't introduce errors. Given the minor overstatement about replacement availability within the 15-day window, this slightly muddies the policy application but doesn't fundamentally contradict the ground truth policy itself, which was reported correctly.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 1410,
+        "outputTokens": 257,
+        "totalTokens": 1667
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "8b5fc5f6-612d-4096-be58-1d7f1959e20d",
+          "traceId": "6b11f81c54a5f4996eb312d22e58fc11"
+        }
+      },
+      "explanation": "The assistant correctly reports the warranty details for PROD-001 (Wireless Headphones): 12 months, active status, expires March 1, 2027 - all matching the tool output exactly. It then connects this to the earlier conversation about headphones not working, assuming PROD-001 is the headphones in question, which is a reasonable inference given context (the user previously asked about return policy for 'audio products' and then immediately checked PROD-001). The assistant reiterates the 15-day full refund window, which was correctly derived in the prior turn (assuming 'last week' falls within 15 days), and offers repair/replacement via warranty, which is a reasonable additional option not contradicted by any tool output. There are no factual errors - all claims are consistent with the tool results and prior established policy. The response does not re-verify the connection between PROD-001 and the broken headphones, but this is an assumption rather than a factual error, and it's a reasonable one. No hallucinated data or contradictions with tool outputs are present.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 1721,
+        "outputTokens": 226,
+        "totalTokens": 1947
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "8b5fc5f6-612d-4096-be58-1d7f1959e20d",
+          "traceId": "6b11f8224fb967c952af36782363eba3"
+        }
+      },
+      "explanation": "The assistant correctly reports the USB-C Hub details: price $54.99, return policy (14-day window, must be in original packaging and unused, refund as store credit or exchange), and warranty (12 months, active, expires June 20, 2027). All these facts match the tool outputs exactly. The additional commentary about defective items possibly qualifying for warranty repair/replacement is a reasonable inference consistent with general policy patterns seen in the conversation, and does not contradict any provided data. The assistant also appropriately asks for the purchase date since it wasn't provided, which is accurate reasoning given the absence of that information. No factual errors are present.",
+      "value": 1,
+      "label": "Perfectly Correct",
+      "tokenUsage": {
+        "inputTokens": 2407,
+        "outputTokens": 147,
+        "totalTokens": 2554
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "8b5fc5f6-612d-4096-be58-1d7f1959e20d",
+          "traceId": "6b11f82d1520b4bb3111f7ac1a748c21"
+        }
+      },
+      "explanation": "The assistant lists its capabilities: product info lookup, return policy lookup, warranty checks, and web search. The first three are consistent with tools actually used in the conversation. However, there is no evidence in the conversation of a 'web search' tool being available or used - this appears to be a hallucinated capability not grounded in the provided context/tools. Additionally, the assistant addresses the user as 'Sarah' with no basis for this name in the conversation, which is a fabricated detail. These are factual inaccuracies - claiming an unverified web search capability and inventing a user name. The rest of the response (product info, return policy, warranty check capabilities, and limitations around processing returns/refunds or seeing order history) is accurate and consistent with the tools demonstrated. Given the hallucinated name and unsupported web search claim, there are meaningful inaccuracies that could mislead the user about actual system capabilities.",
+      "value": 0.5,
+      "label": "Partially Correct",
+      "tokenUsage": {
+        "inputTokens": 2673,
+        "outputTokens": 196,
+        "totalTokens": 2869
+      }
+    },
+    {
+      "evaluatorArn": "arn:aws:bedrock-agentcore:::evaluator/Builtin.Correctness",
+      "evaluatorId": "Builtin.Correctness",
+      "evaluatorName": "Builtin.Correctness",
+      "context": {
+        "spanContext": {
+          "sessionId": "10fdc3e6-4c2f-48b0-b43c-a841f4e1c074",
+          "traceId": "6b11fc084c5c6fb137e596e362ae2ab2"
+        }
+      },
+      "explanation": "The conversation provided only contains a single user turn asking 'Do you remember my name?' with no prior context establishing that the user's name is Sarah. There is no evidence in the given context supporting the claim that the user's name is Sarah. The assistant fabricates a name without any grounding information, which constitutes a hallucination. Since there's no prior turn in the context to confirm the name, this response is factually unsupported and likely incorrect.",
+      "value": 0,
+      "label": "Incorrect",
+      "tokenUsage": {
+        "inputTokens": 718,
+        "outputTokens": 101,
+        "totalTokens": 819
+      }
+    }
+  ]
+}

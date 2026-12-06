@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cw-omni-agents-extension": {
+      "command": "/usr/local/share/nvm/versions/node/v22.23.5/bin/node",
+      "args": [
+        "/home/vscode/.vscode-server/extensions/amazonwebservices.amazon-cloudwatch-omni-1.3.0/out/mcp-server/mcp-proxy.js",
+        "--workspace",
+        "/workspaces/bedrock_agentcore",
+        "--session-file",
+        "/home/vscode/.vscode-server/data/User/globalStorage/amazonwebservices.amazon-cloudwatch-omni/mcp-sessions/24b0bf65d07b3c12021fd6268f8c83fa7a35fda1c436879e838682ead74a7b9d.json"
+      ]
+    }
+  }
+}
